@@ -1,0 +1,5 @@
+{
+  "name": "Blind Sleep Tracker",
+  "description": "Correlate your subjective sleep quality with objective AHI data without bias.",
+  "requestFramePermissions": []
+}
